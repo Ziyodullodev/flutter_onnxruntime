@@ -22,7 +22,7 @@ let package = Package(
     // drops the unused onnxruntime_extensions target. That target's binary was on
     // download.onnxruntime.ai, which is gone, and SwiftPM downloads every binary
     // target of a package, so it broke clean resolves (issue #83).
-    .package(url: "https://github.com/masicai/onnxruntime-swift-package-manager", exact: "1.28.1")
+    .package(url: "https://github.com/Ziyodullodev/onnxruntime-swift-package-manager", exact: "1.28.1-ziyodev.1")
   ],
   targets: [
     // Swift target. `import FlutterMacOS` resolves implicitly through the
